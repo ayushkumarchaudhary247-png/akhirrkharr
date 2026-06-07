@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For BHOOMDIIII ❤️</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#d8b4fe,#ede9fe,#c4b5fd);
+overflow:hidden;
+}
+.page{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+.hidden{display:none}
+button{
+padding:12px 24px;
+border:none;
+border-radius:25px;
+margin:10px;
+font-size:18px;
+cursor:pointer;
+}
+.yes{background:#8b5cf6;color:white;}
+.no{
+background:white;
+color:#8b5cf6;
+border:2px solid #8b5cf6;
+position:relative;
+}
+.card{
+background:#f5f3ff;
+max-width:800px;
+padding:25px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(139,92,246,.25);
+}
+img{
+width:320px;
+height:420px;
+object-fit:cover;
+border-radius:15px;
+}
+.heart{
+position:fixed;
+bottom:-30px;
+animation:up 8s linear forwards;
+font-size:28px;
+}
+#cap{
+font-size:20px;
+font-weight:bold;
+color:#7c3aed;
+}
+.movingText{
+font-size:3rem;
+color:#7c3aed;
+animation:floatText 3s ease-in-out infinite;
+}
+.movingText2{
+font-size:2rem;
+color:#9333ea;
+animation:floatText2 4s ease-in-out infinite;
+}
+@keyframes up{to{transform:translateY(-110vh);opacity:0;}}
+@keyframes floatText{
+0%{transform:translateX(-60px);}
+50%{transform:translateX(60px);}
+100%{transform:translateX(-60px);}
+}
+@keyframes floatText2{
+0%{transform:translateY(-20px);}
+50%{transform:translateY(20px);}
+100%{transform:translateY(-20px);}
+}
+</style>
+</head>
+<body>
+
+<div id="welcome" class="page">
+<h1>Hyyyyy BHOOMDIIII MAMMMM ❤️</h1>
+<p>Woh naa me yeh khe rha tha ki na isko nah app khollo hena Khologe naa? 🥺💌</p>
+<div>
+<button class="yes" onclick="openLetter()">YESSSSS 💖</button>
+<button class="no" id="noBtn">NO 😝</button>
+</div>
+</div>
+
+<div id="letter" class="page hidden">
+<div class="card">
+<h2>💌 I alopologize cutieeeee yrrrr 💌</h2>
+<p id="msg" style="white-space:pre-line"></p>
+<button class="yes" onclick="openGallery()">Aoo apkoo dekhte he milke mtlb niharte he respectfully 📸</button>
+</div>
+</div>
+
+<div id="gallery" class="page hidden">
+<h2>Dekho dekho tum kitni achii lgrii hooo ❤️</h2>
+<img id="photo" src="photo1.jpg" alt="photo">
+<p id="cap">Sabsee achiii wali ❤️</p>
+<div>
+<button onclick="prev()">⬅ Previous</button>
+<button onclick="next()">Next ➡</button>
+</div>
+<button class="yes" onclick="finalPage()">Filhal Final hee yeh 💕</button>
+</div>
+
+<div id="final" class="page hidden">
+<div class="card">
+<h1>Boss Ladyyy❤️</h1>
+<p>Acoording to article 72 president ke pass pardon krne ki power hoti he so please mujhe maaf krde memmmm😭😭🤭
+I know yr mee bhout bar aise hi krdeta hu pr me tumse kbhi jagdna nhi chatha hu sachii me yrr🫠😭 but still woii hena me hu hi batamiz sa henaaa bolo bolo? hunaahh hann hume i know prr jaisa bhi hu syd aisii gdha sa  hu heheheeh😋🤭 prr nhhh i am schiii me sorryyyy yrr mammm me apko sad nhi krna chatha kbhi bhi infact chatha hu bs app aisi mst haste rhe cuteee lgte ho nh yr gusse me bhi 😩😩prr aise jyadaa.wowww yr app bhi nahh kitne achee ho yr bs nh ab normal krdetee he aise bilkul bhi achaa nahi lgraa he schi me bhout ajeeb lggta he aise me rona aajataaa he yrrr schii 🥺🥺appp to bhoomii mam honah krdoge nh maff app mujhe? hena? 🙏😔orr sukriya yrr or sorry bhi dilse me bs kux khrb nhi chtha yhaa so i do that or me toh huhi badmashh. 🥺🙃
+Pr apse bada nahi jaisa app kahoge bs whi hogaa hamehsa 🙏😎i obey your decision devii jii 🫣😩😩</p>
+<h2>shamaa praptii deviiii 💖</h2>
+<button class="yes" onclick="showThankYou()">Thankyou Page 💜</button>
+</div>
+</div>
+
+<div id="thankyou" class="page hidden">
+<h1 class="movingText">💜 Thankyou Bhoomdiii Mamm or woh ghumnee chleeee kyyyyy memmmmmmm????? orr ky me apko VC krluuu mammm??? 💜</h1>
+<h2 class="movingText2">🫣 Hyy Cutieee...... 🫣</h2>
+<p style="font-size:22px;">Abhaarr apka devi apne pura dekhaa iseee  😌💜</p>
+<button class="yes" onclick="goHome()">🏠 Phirse chlee kyy wapas suruwat me </button>
+</div>
+
+<script>
+const noBtn=document.getElementById('noBtn');
+noBtn.addEventListener('mouseover',()=>{
+ noBtn.style.transform=`translate(${Math.random()*400-200}px,${Math.random()*250-125}px)`;
+});
+
+const text=`BHOOMDIIII 💜😩💐,
+
+Mujhse galtii hojati he yrr ky kru thora sa pagall hu syd me bhi prr nahh🫠🫠me ladunga bhi toh tumse hi nah or aaunga bhi  wapas yhi pr nahh or kha jaunga me hena hena hena😋🤭
+
+kukiii mujhe or khi acha lgta hi nhi hee so aisiiiii hee 😙.app ho hi itne ache me ky kru  yrr see nhh dekho toh ek to itne ache🫣 upr se apke baall katayaa mt kro bey pitoge tum ha nai toh respectfully😤😮‍💨,
+waiseee toh me bada hu prr ha as usual apka hi chlega raazz as app supreme he yha ki 🙏😎i am so sorry yrrr achii mammm bhommdi mam.
+
+Sorry Bhoomdiiii... 💜💜`;
+
+function openLetter(){
+document.getElementById('welcome').classList.add('hidden');
+document.getElementById('letter').classList.remove('hidden');
+document.getElementById('msg').textContent='';
+let i=0;
+const t=setInterval(()=>{
+document.getElementById('msg').textContent+=text[i]||'';
+i++;
+if(i>text.length) clearInterval(t);
+},50);
+}
+
+function openGallery(){
+document.getElementById('letter').classList.add('hidden');
+document.getElementById('gallery').classList.remove('hidden');
+show();
+}
+
+const photos=['photo1.jpg','photo2.jpg','photo3.jpg','photo4.jpg','photo5.jpg','photo6.jpg','photo7.jpg','photo8.jpg'];
+const captions=[
+'Sabse achiii wali ❤️',
+'Always slllayerrr 😍',
+'sundrr hi khede  💜',
+'Pretty Bhoomdiii ✨',
+'Oyee idhrr dekh nh motii  🥺',
+'Heheh schll se achi hu  👑',
+'Shrma gye ky 💕',
+'Big mouth suits on you  😚'
+];
+
+let idx=0;
+
+function show(){
+document.getElementById('photo').src=photos[idx];
+document.getElementById('cap').innerText=captions[idx];
+}
+
+function next(){idx=(idx+1)%photos.length;show();}
+function prev(){idx=(idx-1+photos.length)%photos.length;show();}
+
+function finalPage(){
+document.getElementById('gallery').classList.add('hidden');
+document.getElementById('final').classList.remove('hidden');
+}
+
+function showThankYou(){
+document.getElementById('final').classList.add('hidden');
+document.getElementById('thankyou').classList.remove('hidden');
+}
+
+function goHome(){
+document.getElementById('thankyou').classList.add('hidden');
+document.getElementById('welcome').classList.remove('hidden');
+idx=0;
+}
+
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='💜';
+h.style.left=Math.random()*100+'vw';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},500);
+</script>
+</body>
+</html>
